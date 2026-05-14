@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Pract4Hramova</string>
+    <string name="pozdorovatsa">Поздороваться</string>
+    <string name="poschitaem">Посчитаем</string>
+    <string name="greeting">Привет!</string>
+    <string name="initial_text">Нажми на кнопку</string>
+    <string name="image_description">Картинка для нажатий</string>
+    <string name="image_counter_start">Нажатий на картинку: 0</string>
+</resources>
